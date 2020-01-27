@@ -5,6 +5,7 @@
 ## Getting started with Python
 
 Python is moreover an easier programming language than others. 
+### Conditions for beginners
 
 * First of all you need to know some python basics. Otherwise we can't help you.
 * For writing telegram bots we would help you in learning the framework faster.
