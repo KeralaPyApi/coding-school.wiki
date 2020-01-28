@@ -1,1 +1,1 @@
-© KeralaPyApi 2020-22
+Copyright reserved © KeralaPyApi 2020-22
