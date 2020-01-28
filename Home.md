@@ -1,6 +1,6 @@
 # Welcome to the coding-school wiki!
 
-*This is a coding school wiki for python beginners* _only for telegram users_
+**This is a coding school wiki for python beginners** _only for telegram users_
 
 ## Getting started with Python
 
