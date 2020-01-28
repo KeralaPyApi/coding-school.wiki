@@ -1,4 +1,4 @@
-![](https://github.com/organizations/KeralaPyApi/settings/profile)# Welcome to the coding-school wiki!
+# Welcome to the coding-school wiki!
 
 **This is a coding school wiki for python beginners** _only for telegram users_
 
